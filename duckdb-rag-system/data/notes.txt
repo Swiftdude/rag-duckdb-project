@@ -1,0 +1,5 @@
+DuckDB is an in-process OLAP database. It is useful for analytical queries and works well with Python.
+
+RAG stands for Retrieval-Augmented Generation. It retrieves relevant information before generating an answer.
+
+MongoDB is a NoSQL document database. It is commonly used for application data and flexible JSON-like documents.
